@@ -31,3 +31,10 @@ A C programming based Student Management System project that manages student rec
 - Git & GitHub
 
 ## Project Structure
+## Screenshots
+
+### Add Student
+![Add Student](screenshots/add-student.png)
+
+### View Students
+![View Students](screenshots/view-student.png)
